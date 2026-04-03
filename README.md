@@ -56,12 +56,7 @@ My work spans **MLOps, cloud engineering, and AI pipelines**, with hands-on expe
 - [GitHub](https://github.com/claraashraf24)  
 
 ---
+ 
 
-### 💭 **Why I Do What I Do**
-For me, AI isn’t just about algorithms — it’s about building **systems that understand context and help people**.  
-Whether it’s helping a hospital make better decisions, a telecom network detect issues faster, or a team automate what used to take hours — I want to design solutions that actually make work smoother and more human.  
-I’m drawn to projects that balance **precision, purpose, and creativity**, where engineering meets empathy.  
-
----
 
 🩵 *Currently based in Ontario, Canada – learning, building, and contributing to the future of AI in healthcare operations.*
